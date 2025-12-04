@@ -1,0 +1,16 @@
+[
+    {
+        "id": "90a11371-fc8b-454b-8f61-cb38eb027d80",
+        "title": "chizzburger",
+        "price": "2.5$",
+        "description": "zor",
+        "time": "15:13"
+    },
+    {
+        "id": "ad19b4ac-b041-4233-b0cd-bd09d82fdbcc",
+        "title": "hot-dog",
+        "price": "4$",
+        "description": "1.3$",
+        "time": "15:13"
+    }
+]
